@@ -1,7 +1,7 @@
-Introduction – The Charm of Fresh Floral Decor
+**Introduction – The Charm of Fresh Floral Decor**
 There’s something magical about walking into a space that radiates freshness and life. Flowers, in all their colors and forms, have the power to instantly uplift our mood and add character to our surroundings. But when paired with the perfect vase, they become more than just blooms – they become a statement. Among all vase styles, lemon vase flowers stand out for their unique charm, blending a touch of nature with a vibrant, citrus-inspired design that feels like summer all year round.
 
-Why Lemon-Inspired Decor is So Refreshing
+**Why Lemon-Inspired Decor is So Refreshing**
 Home decor trends often evolve, but certain elements remain timeless. Citrus motifs, especially lemon designs, have long been associated with freshness, vitality, and positivity. A lemon vase not only holds flowers but also acts as a decorative piece on its own, making it a centerpiece that brightens any corner of the home. When arranged thoughtfully, lemon vase flowers create a delightful contrast of textures and colors – the vivid yellow tones complementing the greens of stems and the natural hues of petals.
 
 Pairing Blooms with Lemon Vase Flowers
